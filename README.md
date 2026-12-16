@@ -27,8 +27,7 @@ For a well-mixed, constant-property, single-phase liquid, a common temperature-f
 
 $$
 \rho VC_p\frac{dT}{dt}
-=
-\sum_{\mathrm{in}}\dot m_i C_p(T_i-T)
+=\sum_{\mathrm{in}}\dot m_i C_p(T_i-T)
 +Q_{\mathrm{transfer}}
 +Q_{\mathrm{rxn}}
 +Q_{\mathrm{heater}}
@@ -47,8 +46,7 @@ $$
 
 $$
 [C_{\mathrm{th}}]
-=
-\mathrm{kg}\frac{\mathrm J}{\mathrm{kg\,K}}
+=\mathrm{kg}\frac{\mathrm J}{\mathrm{kg\,K}}
 =\frac{\mathrm J}{\mathrm K}.
 $$
 
