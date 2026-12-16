@@ -126,6 +126,10 @@ The volume may still be a dynamic state. It remains in the thermal capacitance, 
 
 ## 2. Conduction — Fourier's law
 
+<img width="2048" height="1536" alt="image" src="https://github.com/user-attachments/assets/b249641d-5721-475b-8945-df7dcfb01767" />
+<img width="575" height="326" alt="Screenshot 2026-12-16 at 12 21 21 AM" src="https://github.com/user-attachments/assets/39e6d768-965f-4239-b480-2feec79913b2" />
+
+
 Conduction transfers energy through molecular interactions, lattice vibrations, and, in metals, mobile electrons. It can occur in solids and stationary fluids. A temperature gradient is the driving force.
 
 ### 2.1 Heat flux and heat transfer rate
@@ -249,6 +253,9 @@ A lumped model can be used when internal temperature gradients are negligible. O
 
 ## 3. Convection — Newton's law of cooling
 
+<img width="1019" height="590" alt="image" src="https://github.com/user-attachments/assets/e23ee8e8-452f-46c6-b636-04d0bc5940bf" />
+
+
 Convection describes heat transfer between a surface and a moving fluid. Conduction through the near-wall fluid and motion in the bulk fluid both contribute to the heat transfer rate.
 
 ### 3.1 Surface convection and boundary layer
@@ -354,6 +361,9 @@ $$
 \left[\frac{1}{R_{\mathrm{th}}}\right]
 =\frac{\mathrm W}{\mathrm K}.
 $$
+
+<img width="639" height="418" alt="Screenshot 2026-12-16 at 12 19 39 AM" src="https://github.com/user-attachments/assets/6a9e7e6e-f5fa-47cb-846d-a836270f4058" />
+
 
 The reciprocal of resistance is thermal conductance. The equation is analogous to Ohm's law for electrical circuits.
 
@@ -476,6 +486,8 @@ The reactor-side film provides the largest individual resistance in this illustr
 ## 5. Other heat transfer and generation terms
 
 ### 5.1 Thermal radiation
+<img width="650" height="656" alt="image" src="https://github.com/user-attachments/assets/680a79ed-94b3-407e-ad9e-08ef8a36a4f0" />
+
 
 For a small gray surface exchanging radiation with large isothermal surroundings,
 
@@ -571,6 +583,9 @@ $$
 Evaporation and melting absorb energy, while condensation and freezing release it. For a sensible-temperature balance, latent heat may be represented explicitly if it has not already been included in stream enthalpies.
 
 ## 6. Heat transfer in a jacketed CSTR
+
+<img width="2008" height="1513" alt="image" src="https://github.com/user-attachments/assets/7c1240f5-9e8e-45b4-8402-a0146e53f1de" />
+
 
 ### 6.1 Process variables and modeling assumptions
 
